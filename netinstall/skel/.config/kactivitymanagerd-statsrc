@@ -1,0 +1,14 @@
+[Favorites-org.kde.plasma.kicker.favorites.instance-45-2ea7f7d2-7cc5-44bf-9954-b0d6c8c48d74]
+ordering=applications:org.kde.dolphin.desktop,applications:systemsettings.desktop,preferred://browser,applications:org.kde.konsole.desktop,applications:org.kde.kate.desktop
+
+[Favorites-org.kde.plasma.kicker.favorites.instance-45-cc18f05d-f1ac-4eab-b4a3-21a66301c82f]
+ordering=applications:org.kde.dolphin.desktop,applications:systemsettings.desktop,preferred://browser,applications:org.kde.konsole.desktop
+
+[Favorites-org.kde.plasma.kicker.favorites.instance-45-global]
+ordering=applications:org.kde.dolphin.desktop,applications:systemsettings.desktop,preferred://browser,applications:org.kde.konsole.desktop,applications:org.kde.kate.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-cc18f05d-f1ac-4eab-b4a3-21a66301c82f]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,ktp-contactlist.desktop,org.kde.discover.desktop
+
+[Favorites-org.kde.plasma.kickoff.favorites.instance-3-global]
+ordering=preferred://browser,org.kde.kontact.desktop,systemsettings.desktop,org.kde.dolphin.desktop,ktp-contactlist.desktop,org.kde.discover.desktop
