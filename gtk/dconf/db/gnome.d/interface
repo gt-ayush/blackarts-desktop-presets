@@ -1,0 +1,3 @@
+[org/gnome/desktop/interface]
+gtk-theme='Blackarts-dark'
+color-scheme='prefer-dark'
