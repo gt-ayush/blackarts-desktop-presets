@@ -1,0 +1,168 @@
+[Aliases]
+AliasList=sayclip /exec sayclip,bug /exec bug,fortune /exec fortune,mail /exec mail,gauge /exec gauge,video /exec media video,audio /exec media audio,media /exec media,uptime /exec uptime,tinyurl /exec tinyurl,sysinfo /exec sysinfo,cmd /exec cmd
+
+[Appearance]
+BacklogLines=99
+ChannelSplitterSizes=836,156
+CloseButtons=true
+CustomTabFont=true
+CustomTextFont=true
+IrcColorCode1=90,90,90
+ListFont=Roboto Mono,10,-1,5,50,0,0,0,0,0,Regular
+NickColor8=0,122,4
+TabFont=Roboto,10,-1,5,50,0,0,0,0,0,Regular
+TextFont=Roboto Mono,10,-1,5,50,0,0,0,0,0,Regular
+TopicSplitterSizes=28,535
+TreeSplitterSizes=145,773
+
+[Autoreplace List]
+Direction0=o
+Direction1=o
+Pattern0=\\[\\[([^\\s]+)\\]\\]#
+Pattern1=(BUG:|bug:)([0-9]+)#
+Regex0=1
+Regex1=1
+Replace0=http://en.wikipedia.org/wiki/Special:Search?go=Go&search=%1#
+Replace1=https://bugs.kde.org/show_bug.cgi?id=%2#
+
+[BanList ViewSettings]
+ColumnSortDescending=false
+ColumnSorted=0
+ColumnWidths=100,100,100
+
+[Button List]
+Button0=Op,/OP %u%n
+Button1=DeOp,/DEOP %u%n
+Button2=WhoIs,/WHOIS %s,%%u%n
+Button3=Version,/CTCP %s,%%u VERSION%n
+Button4=Kick,/KICK %u%n
+Button5=Ban,/BAN %u%n
+Button6=Part,/PART %c Leaving...%n
+Button7=Quit,/QUIT Leaving...%n
+
+[Channel 0]
+Name=#blackarts
+Password=
+
+[Channel 1]
+EnableNotifications=true
+Name=#blackarts-unregistered
+Password=
+
+[ChannelOptionsDialog]
+Size=724,536
+SplitterSizes=230,192
+
+[DCC Settings]
+ColumnWidths=49,90,103,173,70,87,157,87,96,165
+IPv4FallbackIface=0
+PanelSplitter=AAAA/wAAAAEAAAACAAAAVAAAAQUB/////wEAAAACAA==
+
+[Flags]
+EncryptionType=1
+InputFieldsBackgroundColor=true
+TabPlacement=Top
+
+[General Options]
+AutomaticRememberLine=true
+RedirectServerAndAppMsgToStatusPane=true
+ShowTrayIcon=true
+TrayNotify=true
+
+[Highlight List]
+HighlightSoundsEnabled=true
+
+[Identity 0]
+AuthType=nickserv
+AutomaticAway=false
+AutomaticUnaway=false
+AwayInactivity=10
+AwayMessage=
+AwayNick=
+AwayReason=Gone away for now
+Bot=nickserv
+Codec=UTF-8
+Ident=blackarts-live
+InsertRememberLineOnAway=false
+KickReason=User terminated!
+Name=
+Nicknames=blackarts-live-01,blackarts-live-02,blackarts-live-03,blackarts-live-04,blackarts-live-05,blackarts-live-06,blackarts-live-07,blackarts-live-08,blackarts-live-09,blackarts-live-10,blackarts-live-11,blackarts-live-12,blackarts-live-13,blackarts-live-14,blackarts-live-15,blackarts-live-16,blackarts-live-17,blackarts-live-18,blackarts-live-19,blackarts-live-20,blackarts-live-21,blackarts-live-22,blackarts-live-23,blackarts-live-24,blackarts-live-25,blackarts-live-26,blackarts-live-27,blackarts-live-28,blackarts-live-29,blackarts-live-30,blackarts-live-31,blackarts-live-32,blackarts-live-33,blackarts-live-34,blackarts-live-35,blackarts-live-36,blackarts-live-37,blackarts-live-38,blackarts-live-39,blackarts-live-40,blackarts-live-41,blackarts-live-42,blackarts-live-43,blackarts-live-44,blackarts-live-45,blackarts-live-46,blackarts-live-47,blackarts-live-48,blackarts-live-49,blackarts-live-50
+NickservCommand=identify
+PartReason=Konversation terminated!
+Password=
+PemClientCertFile=
+PreShellCommand=
+QuitReason=Konversation terminated!
+Realname=blackarts-live
+ReturnMessage=
+SaslAccount=
+ShowAwayMessage=false
+
+[MainWindow]
+Height 768=705
+Height 828=693
+State=AAAA/wAAAAD9AAAAAAAAA+MAAAJ+AAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAWAG0AYQBpAG4AVABvAG8AbABCAGEAcgAAAAAA/////wAAAAAAAAAA
+ToolBarsMovable=Disabled
+Width 1366=679
+Width 1472=995
+
+[Message Text Colors]
+ActionMessage=0,101,209
+AlternateBackground=20,20,20
+BacklogMessage=127,127,127
+ChannelMessage=230,230,230
+CommandMessage=196,0,196
+Hyperlink=0,221,255
+QueryMessage=195,195,195
+ServerMessage=200,138,13
+TextViewBackground=0,0,0
+
+[Notification Messages]
+ChannelListNoServerSelected=1
+ChannelListWarning=1
+ClearLogfileQuestion=1
+CloseQueryAfterIgnore=1
+HideMenuBarWarning=1
+HideOnCloseInfo=0
+IgnoreNick=1
+Invitation=0
+QuitChannelTab=1
+QuitDCCChatTab=1
+QuitQueryTab=1
+QuitServerTab=1
+QuitWithActiveDccTransfers=1
+ReconnectWithDifferentServer=1
+ReuseExistingConnection=1
+SaveLogfileNote=1
+UnignoreNick=1
+WarnEncodingConflict=1
+systemtrayquitKonversation=1
+
+[Server 0]
+BypassProxy=true
+Password=
+Port=6697
+SSLEnabled=true
+Server=irc.libera.chat
+
+[ServerGroup 0]
+AutoConnect=true
+AutoJoinChannels=Channel 0
+ChannelHistory=Channel 1
+ConnectCommands=
+EnableNotifications=true
+Expanded=true
+Identity=
+Name=libera
+NotifyList=
+ServerList=Server 0
+
+[ServerListDialog]
+ServerListHeaderState=\x00\x00\x00\xff\x00\x00\x00\x00\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x01\xf4\x00\x00\x00\x03\x00\x01\x00\x01\x01\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\x00\xc8\xff\xff\xff\xff\x00\x00\x00\x81\x00\x00\x00\x00\x00\x00\x00\x03\x00\x00\x00d\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x00\xc8\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x00\xc8\x00\x00\x00\x01\x00\x00\x00\x00\x00\x00\x03\xe8\x01\x00\x00\x00\xc8
+Size=533,274
+
+[Tab Notifications]
+TabNotificationsLeds=true
+
+[Themes]
+IconTheme=square
