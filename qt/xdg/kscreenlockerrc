@@ -1,0 +1,8 @@
+[$Version]
+update_info=kscreenlocker.upd:0.1-autolock
+
+[Greeter]
+Theme=blackarts.dark
+
+[Greeter][Wallpaper][org.kde.image][General]
+Image=file:///usr/share/backgrounds//usr/share/backgrounds/Blackarts_dna_spiral_dark_bw.jpg
