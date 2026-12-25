@@ -1,0 +1,18 @@
+[KFileDialog Settings]
+Recent Files[$e]=blackarts-tube-text.jpg,file:///usr/share/backgrounds/blackarts-tube-text.jpg
+Recent URLs[$e]=file:///usr/share/backgrounds/
+detailViewIconSize=16
+
+[Main]
+ActiveView=systemsettings_icon_mode
+
+[MainWindow]
+1280x800 screen: Height=680
+1280x800 screen: Width=1020
+1280x800 screen: Window-Maximized=true
+1280x800 screen: XPosition=213
+1280x800 screen: YPosition=76
+MenuBar=Disabled
+State=AAAA/wAAAAD9AAAAAAAABQAAAAKqAAAABAAAAAQAAAAIAAAACPwAAAABAAAAAgAAAAEAAAAWAG0AYQBpAG4AVABvAG8AbABCAGEAcgEAAAAA/////wAAAAAAAAAA
+ToolBarsMovable=Disabled
+Virtual1=Virtual1
