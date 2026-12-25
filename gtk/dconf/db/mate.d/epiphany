@@ -1,0 +1,6 @@
+[org/gnome/epiphany]
+default-search-engine='DuckDuckGo'
+homepage-url='about:blank'
+
+[org/gnome/epiphany/reader]
+color-scheme='dark'
