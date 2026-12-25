@@ -1,0 +1,163 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xbel version="1.0" xmlns:bookmark="http://www.freedesktop.org/standards/desktop-bookmarks" xmlns:mime="http://www.freedesktop.org/standards/shared-mime-info">
+  <bookmark href="file:///home/blackarts/.config/kactivitymanagerd-statsrc" added="2023-12-29T19:34:25.088000Z" modified="2023-12-29T19:37:59.957000Z" visited="2023-12-29T19:37:59.957000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:37:59.957000Z" count="2"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/plasma-org.kde.plasma.desktop-appletsrc" added="2023-12-29T19:35:00.686000Z" modified="2023-12-29T19:35:00.686000Z" visited="2023-12-29T19:35:00.686000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:35:00.686000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/plasmarc" added="2023-12-29T19:36:01.070000Z" modified="2023-12-29T19:36:01.070000Z" visited="2023-12-29T19:36:01.070000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:36:01.070000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/plasmashellrc" added="2023-12-29T19:36:07.190000Z" modified="2023-12-29T19:36:07.190000Z" visited="2023-12-29T19:36:07.190000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:36:07.190000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/powermanagementprofilesrc" added="2023-12-29T19:36:28.398000Z" modified="2023-12-29T19:36:28.398000Z" visited="2023-12-29T19:36:28.398000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:36:28.398000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/ksmserverrc" added="2023-12-29T19:36:51.197000Z" modified="2023-12-29T19:36:51.197000Z" visited="2023-12-29T19:36:51.197000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:36:51.197000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/kscreenlockerrc" added="2023-12-29T19:36:58.613000Z" modified="2023-12-29T19:36:58.613000Z" visited="2023-12-29T19:36:58.613000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:36:58.613000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/kdeglobals" added="2023-12-29T19:37:24.974000Z" modified="2023-12-29T19:37:24.974000Z" visited="2023-12-29T19:37:24.974000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:37:24.974000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/kded5rc" added="2023-12-29T19:37:32.261000Z" modified="2023-12-29T19:37:32.261000Z" visited="2023-12-29T19:37:32.261000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:37:32.261000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/kcminputrc" added="2023-12-29T19:37:38.686000Z" modified="2023-12-29T19:37:38.686000Z" visited="2023-12-29T19:37:38.686000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:37:38.686000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/kactivitymanagerdrc" added="2023-12-29T19:37:53.197000Z" modified="2023-12-29T19:37:53.197000Z" visited="2023-12-29T19:37:53.197000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:37:53.197000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/kdedefaults/kscreenlockerrc" added="2023-12-29T19:38:19.277000Z" modified="2023-12-29T19:38:19.277000Z" visited="2023-12-29T19:38:19.277000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:38:19.277000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/kdedefaults/ksplashrc" added="2023-12-29T19:38:23.797000Z" modified="2023-12-29T19:38:23.797000Z" visited="2023-12-29T19:38:23.797000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:38:23.797000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/kdedefaults/plasmarc" added="2023-12-29T19:38:31.486000Z" modified="2023-12-29T19:38:31.486000Z" visited="2023-12-29T19:38:31.486000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:38:31.486000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.config/kdedefaults/kcminputrc" added="2023-12-29T19:38:36.445000Z" modified="2023-12-29T19:38:36.445000Z" visited="2023-12-29T19:38:36.445000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="text/plain"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:38:36.445000Z" count="1"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+  <bookmark href="file:///home/blackarts/.local/share/recently-used.xbel" added="2023-12-29T19:39:14.581000Z" modified="2023-12-29T19:40:03.946000Z" visited="2023-12-29T19:40:03.946000Z">
+    <info>
+      <metadata owner="http://freedesktop.org">
+        <mime:mime-type type="application/x-xbel"/>
+        <bookmark:applications>
+          <bookmark:application name="org.kde.kate" exec="kate -b %U %u" modified="2023-12-29T19:40:03.946000Z" count="3"/>
+        </bookmark:applications>
+      </metadata>
+    </info>
+  </bookmark>
+</xbel>
