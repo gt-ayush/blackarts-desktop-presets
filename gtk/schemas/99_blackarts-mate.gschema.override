@@ -1,0 +1,5 @@
+[org.mate.panel.object]
+custom-icon='/usr/share/icons/blackarts/logo.svg'
+object-type='menu'
+use-custom-icon=true
+
