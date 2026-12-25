@@ -1,0 +1,18 @@
+[Desktop Entry]
+Comment[de_DE]=
+Comment=
+Exec=/bin/bash -c "/home/$USER/.config/old-autostart-scripts/ssh-add.sh"
+GenericName[de_DE]=add ssh keys to the daemon
+GenericName=add ssh keys to the daemon
+Icon=dialog-scripts
+MimeType=
+Name[de_DE]=ssh-add.sh
+Name=ssh-add.sh
+Path=
+StartupNotify=true
+Terminal=false
+TerminalOptions=
+Type=Application
+X-KDE-AutostartScript=true
+X-KDE-SubstituteUID=false
+X-KDE-Username=
